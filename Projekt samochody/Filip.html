@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal o samochodach</title>
+    <link rel="stylesheet" href="samochody.css">
+</head>
+<body>
+
+<h1>Portal o samochodach</h1>
+
+<button onclick="changeColor()">Zmień kolor tła</button>
+
+<div class="box">
+    <h2>Logowanie</h2>
+    <input type="text" id="login">
+    <button onclick="login()">Zaloguj</button>
+    <p id="hello"></p>
+</div>
+
+<div class="box">
+    <h2>Hasło dnia</h2>
+    <p id="quote"></p>
+</div>
+
+<div class="box">
+    <h2>Szukaj samochodu</h2>
+    <input type="text" id="search" onkeyup="searchCars()">
+</div>
+
+<div class="box" id="cars"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
